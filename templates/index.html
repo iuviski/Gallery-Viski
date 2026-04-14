@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Art Gallery</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Gallery Viski</h1>
+
+    <div class="filters">
+        <button onclick="filterSelection('all')">Все</button>
+        <button onclick="filterSelection('impressionism')">Импрессионизм</button>
+        <button onclick="filterSelection('realism')">Реализм</button>
+        <button onclick="filterSelection('abstract')">Абстракция</button>
+        <button onclick="filterSelection('contemporary')">Современное</button>
+        <button onclick="filterSelection('street-art')">Street Art</button>
+    </div>
+</header>
+
+<main class="gallery" id="gallery"></main>
+
+<div id="modal" class="modal" onclick="closeModal()">
+    <img id="modal-img">
+    <p id="modal-text"></p>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
